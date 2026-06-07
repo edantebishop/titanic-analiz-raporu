@@ -1,0 +1,121 @@
+/* Responsive overrides for Jupyter nbconvert HTML reports */
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+main.jp-Notebook,
+.jp-Notebook {
+  max-width: 100%;
+  width: 100%;
+  box-sizing: border-box;
+  padding-left: max(12px, env(safe-area-inset-left));
+  padding-right: max(12px, env(safe-area-inset-right));
+}
+
+.jp-Cell,
+.jp-Cell-inputWrapper,
+.jp-Cell-outputWrapper,
+.jp-OutputArea,
+.jp-OutputArea-child,
+.jp-OutputArea-output,
+.jp-InputArea,
+.jp-RenderedHTMLCommon {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.jp-RenderedImage img,
+.jp-OutputArea-output img {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.plotly-graph-div {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.jp-OutputArea-output > div[style*="width"] {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.jp-OutputArea-output .dataframe,
+.jp-RenderedHTMLCommon table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.jp-RenderedHTMLCommon {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+pre,
+.highlight pre,
+.jp-RenderedText pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.jp-CodeMirrorEditor,
+.cm-editor {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .jp-Notebook {
+    padding: 8px !important;
+  }
+
+  .jp-InputPrompt,
+  .jp-OutputPrompt {
+    display: none !important;
+  }
+
+  .jp-Cell-inputWrapper,
+  .jp-Cell-outputWrapper,
+  .jp-OutputArea-child {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+  }
+
+  .jp-OutputArea-child {
+    flex-direction: column !important;
+  }
+
+  .jp-RenderedHTMLCommon h1 {
+    font-size: 1.5rem;
+  }
+
+  .jp-RenderedHTMLCommon h2 {
+    font-size: 1.25rem;
+  }
+
+  .jp-RenderedHTMLCommon h3 {
+    font-size: 1.1rem;
+  }
+
+  .jp-Collapser {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .jp-RenderedHTMLCommon table,
+  .dataframe {
+    font-size: 0.72rem;
+  }
+}
