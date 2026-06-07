@@ -1,6 +1,6 @@
 # Titanic Veri Analizi Raporu
 
-Pandas, Matplotlib, Seaborn ve Plotly ile hazırlanmış bir veri analizi raporu.
+Pandas, Matplotlib ve Seaborn ile hazırlanmış bir veri analizi raporu.
 
 **Canlı rapor:** https://edantebishop.github.io/titanic-analiz-raporu/  
 **Yönetici özeti:** https://edantebishop.github.io/titanic-analiz-raporu/ozet/
@@ -12,8 +12,8 @@ Pandas, Matplotlib, Seaborn ve Plotly ile hazırlanmış bir veri analizi raporu
 
 - Veri seti tanıtımı ve keşif analizi
 - Veri temizliği (eksik değer doldurma)
-- Tanımsal istatistikler (`describe`, `value_counts`, korelasyon, gruplandırma)
-- 9 farklı görselleştirme (histogram, boxplot, scatter, bar, heatmap, KDE, Plotly)
+- Tanımsal istatistikler (`describe`, `value_counts`, gruplandırma)
+- 6 farklı görselleştirme (eksik değer, histogram, boxplot, scatter, bar, KDE)
 - Bulgular, sınırlılıklar ve gelecek çalışmalar
 - Mobil uyumlu (responsive) HTML rapor — kod hücreleri gizli
 
