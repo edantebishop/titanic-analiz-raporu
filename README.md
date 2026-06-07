@@ -15,7 +15,7 @@ Pandas, Matplotlib ve Seaborn ile hazırlanmış bir veri analizi raporu.
 - Tanımsal istatistikler (`describe`, `value_counts`, gruplandırma)
 - 6 farklı görselleştirme (eksik değer, histogram, boxplot, scatter, bar, KDE)
 - Bulgular, sınırlılıklar ve gelecek çalışmalar
-- Mobil uyumlu (responsive) HTML rapor — kod hücreleri gizli
+- Mobil uyumlu (responsive) HTML rapor — kod ve çıktılar birlikte
 
 ## Proje Yapısı
 
